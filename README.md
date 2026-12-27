@@ -1,1 +1,1 @@
-Primera version de este proyecto de grado, utiliza lenduaje js,php,css en la segunda fase lo llevaremos a laravel con POO para ya en la tercera fase poder relaizar la parte final, aceptamos criticas constructivas jeje
+Primera version de este proyecto de grado, utiliza lenduaje js,php,css en la segunda fase lo llevaremos a laravel con POO para ya en la tercera fase poder realizar la parte final, aceptamos criticas constructivas jeje
